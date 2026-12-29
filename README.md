@@ -1,8 +1,8 @@
-THREE-TIER WEB SEARCH APPLICATION
+# THREE-TIER WEB SEARCH APPLICATION
 
 This project is a small Python application that demonstrates a three-tier client/server design. The client sends a keyword to the processing server. The processing server retrieves a collection of HTML pages from the database server, creates a keyword index, calculates page ranks, and returns matching URLs.
 
-ARCHITECTURE
+## ARCHITECTURE
 
 Tier 1 — Client (client.py)
 Prompts the user for a keyword and displays matching URLs and their ranks.
@@ -15,7 +15,7 @@ Stores and serves the sample HTML pages to the processing server.
 
 The sample pages are stored in memory in db.py. No separate database installation or third-party packages are required.
 
-REQUIREMENTS
+## REQUIREMENTS
 
 - Python 3
 - No third-party packages
@@ -44,7 +44,7 @@ On Windows, use "py" instead of "python" if that is the command configured for P
 
     py db.py
 
-CONFIGURATION
+## CONFIGURATION
 
 The default hosts and ports are set near the top of each Python file:
 
@@ -55,7 +55,7 @@ Client processing server address: localhost, port 5000
 
 The default settings work when all three programs run on one computer. If they run on different computers, update the host settings to use reachable addresses and allow the required TCP ports through the firewall.
 
-NOTES
+## NOTES
 
 - Start the database server before the processing server.
 - The processing server gets the page cache and builds its index once when it starts.
@@ -63,7 +63,7 @@ NOTES
 - The sample cache is stored in memory and resets when db.py restarts.
 - The rank calculation uses a fixed number of iterations and a damping factor configured in server.py.
 
-PROJECT FILES
+## PROJECT FILES
 
 client.py — Tier 1: command-line search client
 server.py — Tier 2: indexing, ranking, and search service
